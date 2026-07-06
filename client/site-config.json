@@ -1,0 +1,220 @@
+{
+  "settings": {
+    "apiBaseUrl": ""
+  },
+  "site": {
+    "documentTitle": "Baby Shower - Lista de regalos",
+    "brand": "Baby Shower",
+    "hero": {
+      "eyebrow": "Celebrando la llegada de nuestra bebe",
+      "title": "Lista de regalos para nuestra princesa",
+      "subtitle": "Gracias por acompañarnos en esta etapa tan especial.",
+      "description": "Elige un regalo disponible, escribe tu nombre y confirma tu asistencia. Mira la lista de regalos y elige uno que este disponible.",
+      "buttonText": "Ver lista de regalos",
+      "bannerImage": "assets/banner.jpg"
+    },
+    "giftList": {
+      "eyebrow": "Lista de regalos",
+      "title": "Escoge un detalle especial",
+      "description": "Cada regalo muestra su disponibilidad en tiempo real. Cuando alguien reserve un regalo, aparecera como reservado."
+    },
+    "footerText": "Gracias por hacer parte de este momento tan bonito."
+  },
+  "ui": {
+    "available": "Disponible",
+    "partiallyReserved": "cupos reservados",
+    "reservedSeal": "RESERVADO",
+    "completedSeal": "COMPLETADO",
+    "reservedBy": "Reservado por:",
+    "giftButton": "Quiero regalar este",
+    "exampleLink": "Ver link de ejemplo",
+    "nameLabel": "Nombre de quien regalara el producto",
+    "namePlaceholder": "Escribe tu nombre",
+    "confirmButton": "Confirmar regalo",
+    "closeModal": "Cerrar",
+    "loading": "Cargando regalos...",
+    "empty": "Aun no hay regalos disponibles.",
+    "nameRequired": "Por favor escribe tu nombre antes de confirmar.",
+    "confirmQuestion": "Confirmas que deseas reservar este regalo?",
+    "success": "Regalo reservado con exito. Muchas gracias!",
+    "genericError": "No pudimos completar la reserva. Intentalo de nuevo."
+  },
+  "gifts": [
+    {
+      "slug": "esterilizador",
+      "nombre": "Esterilizador",
+      "imagen": "assets/regalos/esterilizador.jpg",
+      "descripcion": "Esterilizador para teteros.",
+      "linkEjemplo": "https://www.mercadolibre.com.co/p/MCO35955370?matt_tool=15401541&pdp_filters=item_id:MCO2379039836&ua=VcX_ddB6vqDAPf8113RElJgIGiBzvOcb5B4UoC-BOkBHEiM#origin=share&sid=share&wid=MCO2379039836&action=copy",
+      "cupos": 1
+    },
+    {
+      "slug": "silla-para-comer",
+      "nombre": "Silla para comer",
+      "imagen": "assets/regalos/silla-para-comer.jpg",
+      "descripcion": "Silla comoda y segura para la hora de comer.",
+      "linkEjemplo": "https://www.carestino.com.co/producto/silla-comedor-baku-gris",
+      "cupos": 1
+    },
+    {
+      "slug": "teteros-anti-colicos",
+      "nombre": "Teteros Anti Colicos Philips Avent",
+      "imagen": "assets/regalos/teteros-anti-colicos.jpg",
+      "descripcion": "Teteros anti colicos para los primeros meses de la bebe.",
+      "linkEjemplo": "https://www.farmatodo.com.co/producto/500028315",
+      "cupos": 1
+    },
+    {
+      "slug": "vaso-antiderrames",
+      "nombre": "Vaso Antiderrames",
+      "imagen": "assets/regalos/vaso-antiderrames.jpg",
+      "descripcion": "Vaso practico para evitar derrames durante la alimentacion.",
+      "linkEjemplo": "https://a.co/d/056C6LrM",
+      "cupos": 1
+    },
+    {
+      "slug": "bodys-algodon",
+      "nombre": "Bodys 100% algodon",
+      "imagen": "assets/regalos/bodys-algodon.jpg",
+      "descripcion": "Bodys suaves de algodon para el uso diario, a partir de talla 6 meses en adelante.",
+      "linkEjemplo": "https://www.babyfresh.co/products/745959-026077?variant=53748131201396",
+      "cupos": 1
+    },
+    {
+      "slug": "vestidos-ropa-nina",
+      "nombre": "Vestidos y ropa de niña",
+      "imagen": "assets/regalos/vestidos-ropa-nina.jpg",
+      "descripcion": "Vestidos y prendas tiernas para diferentes ocasiones, a partir de talla 6 meses en adelante.",
+      "linkEjemplo": "",
+      "cupos": 1
+    },
+    {
+      "slug": "pijamas-nina",
+      "nombre": "Pijamas niña",
+      "imagen": "assets/regalos/pijamas-nina.jpg",
+      "descripcion": "Pijamas comodas y suaves para dormir calientita, a partir de talla 6 meses en adelante.",
+      "linkEjemplo": "",
+      "cupos": 1
+    },
+    {
+      "slug": "zapaticos-nina",
+      "nombre": "Zapaticos niña",
+      "imagen": "assets/regalos/zapaticos-nina.jpg",
+      "descripcion": "Zapaticos delicados para completar sus primeros conjuntos, a partir de talla 6 meses en adelante.",
+      "linkEjemplo": "",
+      "cupos": 1
+    },
+    {
+      "slug": "muselinas",
+      "nombre": "Muselinas",
+      "imagen": "assets/regalos/muselinas.jpg",
+      "descripcion": "Muselinas suaves y versatiles para el cuidado diario.",
+      "linkEjemplo": "https://a.co/d/0a44NJKJ",
+      "cupos": 1
+    },
+    {
+      "slug": "juguetes-montessori",
+      "nombre": "Juguetes Montessori",
+      "imagen": "assets/regalos/juguetes-montessori.jpg",
+      "descripcion": "Juguetes de estimulacion temprana inspirados en Montessori.",
+      "linkEjemplo": "",
+      "cupos": 1
+    },
+    {
+      "slug": "jirafa-sophie",
+      "nombre": "La Jirafa Sophie",
+      "imagen": "assets/regalos/jirafa-sophie.jpg",
+      "descripcion": "Juguete clasico de estimulacion sensorial para bebes.",
+      "linkEjemplo": "https://www.mercadolibre.com.co/p/MCO2063532704?matt_tool=15401541&pdp_filters=item_id:MCO1817585079&ua=sUy4u2o2h2EntsLumJvrmmGiiv_K6snAR8WXidWY0PLx2bc#origin=share&sid=share&wid=MCO1817585079&action=copy",
+      "cupos": 1
+    },
+    {
+      "slug": "cambiador-portatil",
+      "nombre": "Cambiador portatil",
+      "imagen": "assets/regalos/cambiador-portatil.jpg",
+      "descripcion": "Cambiador facil de llevar para salidas y paseos.",
+      "linkEjemplo": "https://www.mercadolibre.com.co/p/MCO61118430?matt_tool=15401541&pdp_filters=item_id:MCO3957904904&ua=aizcwvA66XL9ILtaRBXalEiRMHmOwetMszlFjjAel7OH3hY#origin=share&sid=share&wid=MCO3957904904&action=copy",
+      "cupos": 1
+    },
+    {
+      "slug": "cargador-fular",
+      "nombre": "Cargador o Fular",
+      "imagen": "assets/regalos/cargador-fular.jpg",
+      "descripcion": "Fular o cargador para llevar a la bebe con comodidad.",
+      "linkEjemplo": "https://www.carestino.com.co/producto/fular-porta-bebe-gris-claro",
+      "cupos": 1
+    },
+    {
+      "slug": "luz-bebe-roja",
+      "nombre": "Luz de bebe (Luz roja)",
+      "imagen": "assets/regalos/luz-bebe-roja.jpg",
+      "descripcion": "Luz suave para acompanar las noches y cambios de rutina.",
+      "linkEjemplo": "https://a.co/d/0cQlOwj5",
+      "cupos": 1
+    },
+    {
+      "slug": "toallas",
+      "nombre": "Toallas",
+      "imagen": "assets/regalos/toallas.jpg",
+      "descripcion": "Toallas suaves para despues del baño.",
+      "linkEjemplo": "",
+      "cupos": 1
+    },
+    {
+      "slug": "cobijas-algodon",
+      "nombre": "Cobijas 100% algodon",
+      "imagen": "assets/regalos/cobijas-algodon.jpg",
+      "descripcion": "Cobijas ligeras y suaves de algodon.",
+      "linkEjemplo": "",
+      "cupos": 1
+    },
+    {
+      "slug": "cojin-lactancia",
+      "nombre": "Cojin de lactancia",
+      "imagen": "assets/regalos/cojin-lactancia.jpg",
+      "descripcion": "Cojin para apoyar comodamente la lactancia.",
+      "linkEjemplo": "https://www.mercadolibre.com.co/p/MCO66571310?matt_tool=15401541&pdp_filters=item_id:MCO1858189027&ua=ls8mzJr5W7CY0ybzI2rFMPOc6EvQmEG_tf9rT9FhXI05xso#origin=share&sid=share&wid=MCO1858189027&action=copy",
+      "cupos": 1
+    },
+    {
+      "slug": "baberos-silicona",
+      "nombre": "Baberos en silicona",
+      "imagen": "assets/regalos/baberos-silicona.jpg",
+      "descripcion": "Baberos faciles de limpiar para la hora de comer.",
+      "linkEjemplo": "https://a.co/d/0ercyp9W",
+      "cupos": 1
+    },
+    {
+      "slug": "extractor-mocos",
+      "nombre": "Extractor de mocos (Kit de aseo)",
+      "imagen": "assets/regalos/extractor-mocos.jpg",
+      "descripcion": "Kit de aseo practico para el cuidado diario.",
+      "linkEjemplo": "https://a.co/d/0bRc553T",
+      "cupos": 1
+    },
+    {
+      "slug": "lima-electrica",
+      "nombre": "Lima electrica",
+      "imagen": "assets/regalos/lima-electrica.jpg",
+      "descripcion": "Lima suave para cuidar las uñas de la bebe.",
+      "linkEjemplo": "https://a.co/d/01EykBMH",
+      "cupos": 1
+    },
+    {
+      "slug": "organizador-panales",
+      "nombre": "Organizador de pañales",
+      "imagen": "assets/regalos/organizador-panales.jpg",
+      "descripcion": "Organizador para tener pañales y accesorios siempre a mano.",
+      "linkEjemplo": "https://a.co/d/00rM8DA0",
+      "cupos": 1
+    },
+    {
+      "slug": "calentador-portatil-leche",
+      "nombre": "Calentador portatil de leche",
+      "imagen": "assets/regalos/calentador-portatil-leche.jpg",
+      "descripcion": "Calentador portatil para mantener la leche lista fuera de casa.",
+      "linkEjemplo": "https://a.co/d/06WRy6NL",
+      "cupos": 1
+    }
+  ]
+}

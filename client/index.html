@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Lista de regalos para Baby Shower con reservas en tiempo real."
+    />
+    <title>Baby Shower - Lista de regalos</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="hero" id="inicio">
+      <div class="hero__media" id="heroMedia" aria-hidden="true"></div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+
+      <nav class="topbar" aria-label="Navegacion principal">
+        <a class="brand" id="brandName" href="#inicio">Baby Shower</a>
+      </nav>
+
+      <div class="hero__content">
+        <p class="eyebrow" id="heroEyebrow"></p>
+        <h1 id="heroTitle"></h1>
+        <p class="hero__subtitle" id="heroSubtitle"></p>
+        <p class="hero__description" id="heroDescription"></p>
+        <button class="hero__button" id="scrollToGiftsButton" type="button"></button>
+      </div>
+    </header>
+
+    <main>
+      <section class="gift-section" id="lista-regalos" aria-labelledby="giftListTitle">
+        <div class="section-heading">
+          <p class="eyebrow" id="giftListEyebrow"></p>
+          <h2 id="giftListTitle"></h2>
+          <p id="giftListDescription"></p>
+        </div>
+
+        <div class="gifts-grid" id="giftsGrid" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p id="footerText"></p>
+    </footer>
+
+    <div class="modal" id="giftModal" hidden>
+      <div class="modal__overlay" data-close-modal></div>
+      <section
+        class="modal__dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="modalGiftName"
+      >
+        <button class="modal__close" type="button" data-close-modal aria-label="Cerrar">
+          <span aria-hidden="true">&times;</span>
+        </button>
+
+        <div class="modal__image-wrap">
+          <img id="modalGiftImage" src="" alt="" />
+        </div>
+
+        <div class="modal__content">
+          <p class="modal__status" id="modalGiftStatus"></p>
+          <h3 id="modalGiftName"></h3>
+          <p id="modalGiftDescription"></p>
+          <a class="modal__link" id="modalGiftLink" href="#" target="_blank" rel="noreferrer">
+          </a>
+
+          <form class="reservation-form" id="reservationForm">
+            <label for="reservedByInput" id="reservedByLabel"></label>
+            <input
+              id="reservedByInput"
+              name="reservadoPor"
+              type="text"
+              autocomplete="name"
+              maxlength="80"
+              required
+            />
+            <button class="confirm-button" id="confirmGiftButton" type="submit"></button>
+            <p class="form-message" id="formMessage" role="alert"></p>
+          </form>
+        </div>
+      </section>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
